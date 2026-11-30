@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-30T00:04:09.247249",
+    "last_updated": "2026-11-30T08:05:25.032225",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.103"
@@ -119,7 +119,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": -3.5
+        "value": -2.6
       }
     },
     "signal_summary": {
@@ -129,8 +129,8 @@
       "unavailable": 4
     },
     "phase_context": {
-      "phase": "Base",
-      "phase_week": 1,
+      "phase": null,
+      "phase_week": 0,
       "amber_threshold": 2,
       "modifier_applied": "default"
     },
@@ -141,9 +141,9 @@
   },
   "history": {
     "available": true,
-    "last_generated": "2026-10-18",
-    "age_days": 42,
-    "total_months": 18,
+    "last_generated": "2026-11-30",
+    "age_days": 0,
+    "total_months": 19,
     "history_confidence": "high"
   },
   "summary": {
@@ -168,17 +168,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 16.84,
-      "atl": 20.29,
-      "tsb": -3.45,
-      "ramp_rate": 0.48,
+      "ctl": 16.59,
+      "atl": 19.19,
+      "tsb": -2.6,
+      "ramp_rate": 0.23,
       "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
-      "eftp": 180.9,
-      "w_prime": 15195,
+      "eftp": 180.7,
+      "w_prime": 15180,
       "w_prime_kj": 15.2,
-      "p_max": 680,
+      "p_max": 679,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -509,7 +509,7 @@
           },
           "coverage_ratio": 0.86,
           "ftp_used": 230,
-          "w_prime_used": 15195,
+          "w_prime_used": 15180,
           "ftp_staleness_days": 226,
           "model_trust_note": "CP/W' model (P=CP+W'/t) is primary for durations \u226420min where W' contribution is meaningful. Coggan duration factors (Allen & Coggan, 3rd ed.) are the established reference for \u226560min. 30min is the crossover zone where both apply. model_divergence_pct = (actual - CP_model) / CP_model \u00d7 100. Positive divergence at short durations may indicate strong anaerobic capacity or stale W' value. Indoor MMP is typically 3-5% lower than outdoor (cooling, motivation) \u2014 source flag indicates which environment produced each anchor."
         }
@@ -530,13 +530,15 @@
       "completed_dates": []
     },
     "phase_detection": {
-      "phase": "Base",
-      "confidence": "medium",
-      "reason_codes": [],
+      "phase": null,
+      "confidence": "low",
+      "reason_codes": [
+        "BUILD_BASE_AMBIGUOUS"
+      ],
       "basis": {
         "stream_1": {
-          "ctl_slope": null,
-          "acwr_trend": null,
+          "ctl_slope": 2.0,
+          "acwr_trend": "falling",
           "hard_day_pattern": 0.3,
           "weeks_available": 4
         },
@@ -554,12 +556,14 @@
         "stream_agreement": null
       },
       "previous_phase": null,
-      "phase_duration_weeks": 1,
+      "phase_duration_weeks": 0,
       "dossier_declared": null,
       "dossier_agreement": null
     },
-    "phase_detected": "Base",
-    "phase_triggers": [],
+    "phase_detected": null,
+    "phase_triggers": [
+      "BUILD_BASE_AMBIGUOUS"
+    ],
     "seasonal_context": "Off-season / Transition",
     "benchmark_indoor": {
       "current_ftp": null,
@@ -575,13 +579,13 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 180.9,
-    "w_prime": 15195,
+    "eftp": 180.7,
+    "w_prime": 15180,
     "w_prime_kj": 15.2,
-    "p_max": 680,
+    "p_max": 679,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-11-30T00:04:09.246231",
+    "calculation_timestamp": "2026-11-30T08:05:25.031466",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
