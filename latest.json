@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-21T01:41:07.865166",
+    "last_updated": "2026-12-21T07:53:02.990167",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.103"
@@ -560,14 +560,15 @@
       },
       "dfa_a1_profile": null
     },
-    "consistency_index": 0.4,
+    "consistency_index": 0.5,
     "consistency_details": {
-      "planned_days": 5,
+      "planned_days": 6,
       "completed_days": 3,
-      "matched_days": 2,
+      "matched_days": 3,
       "planned_dates": [
         "2026-12-15",
         "2026-12-16",
+        "2026-12-17",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21"
@@ -630,13 +631,13 @@
     "p_max": 680,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-21T01:41:07.863907",
+    "calculation_timestamp": "2026-12-21T07:53:02.989210",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
       "activities_7d": 9,
       "activities_28d": 29,
-      "planned_workouts_7d": 5,
+      "planned_workouts_7d": 7,
       "ftp_history_days": {
         "indoor": 0,
         "outdoor": 247
@@ -2436,17 +2437,17 @@
   ],
   "planned_workouts": [
     {
-      "id": 163225436,
+      "id": 171738768,
       "date": "2026-12-21",
-      "name": "Intervals 7x1",
+      "name": "Intervals 7-8x1 (by feel)",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 28,
-      "duration_hours": 0.65,
-      "duration_formatted": "39m",
-      "workout_summary": "15m @124bpm | 7\u00d71m / 1m rec | 10m @124bpm",
+      "planned_tss": 30,
+      "duration_hours": 0.68,
+      "duration_formatted": "41m",
+      "workout_summary": "15m @124bpm | 8\u00d71m / 1m rec | 10m @124bpm",
       "has_terrain": false,
-      "description": "Warm up\n- 15m 60-83% LTHR\n\nMain set 7x\n- 1m 6:00-6:25/mi Pace\n- 1m easy jog (5 mph)\n\nCool down\n- 10m 60-83% LTHR"
+      "description": "Do 7. Take the 8th only if rep 7 still felt controlled and your form held; skip it by pressing lap.\n\nWarm up\n- 15m 60-83% LTHR\n\nMain set 8x\n- 1m 6:00-6:25/mi Pace\n- 1m easy jog (5 mph)\n\nCool down\n- 10m 60-83% LTHR"
     },
     {
       "id": 163225437,
@@ -2472,7 +2473,7 @@
       "duration_formatted": "40m",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "Top of easy: HR 138-145, never above 145. Steady, conversational. After work, then Gym B (moved up from Thursday; you fly Thursday morning).\n\n- 40m 79-83% LTHR"
+      "description": "Top of easy: HR 138-145, never above 145. Steady, conversational. After work (moved up from Thursday; you fly Thursday morning). Gym B happens at the Airbnb later in the week.\n\n- 40m 79-83% LTHR"
     },
     {
       "id": 170589969,
@@ -2591,15 +2592,15 @@
       "description_preview": "Back home.\n- 45m 60-83% LTHR"
     },
     {
-      "id": 163225454,
+      "id": 171682222,
       "date": "2027-01-04",
-      "name": "Intervals 8x1",
+      "name": "Threshold 5x3",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 30,
-      "duration_hours": 0.68,
-      "duration_formatted": "41m",
-      "workout_summary": "15m @124bpm | 8\u00d71m / 1m rec | 10m @124bpm",
+      "planned_tss": 31,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
+      "workout_summary": "15m @124bpm | 5\u00d73m @164bpm / 1m rec | 10m @124bpm",
       "has_terrain": false
     },
     {
